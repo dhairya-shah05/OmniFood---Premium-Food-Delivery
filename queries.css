@@ -1,0 +1,726 @@
+@media (max-width: 834px) {
+    .section-header {
+        width: 100%;
+        margin: 0;
+    }
+
+    .section-header h1 {
+
+        font-size: 1.7rem;
+    }
+
+    .section-header p {
+        font-size: 1.1rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    .about-us {
+        padding: 40px;
+    }
+
+    .about-us-items {
+        display: grid;
+        grid-template-columns: auto auto;
+        margin: 0;
+        width: 100%;
+        padding: 0;
+    }
+
+    .item {
+        width: 100%;
+    }
+
+    .item p {
+        font-size: 1rem;
+    }
+
+    .item h2 {
+        font-size: 1.3rem;
+    }
+
+    .hiw-body {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .hiw-steps {
+        padding: 20px;
+        gap: 0;
+    }
+
+    .download-links {
+        justify-content: center;
+
+    }
+
+    .hiw-steps p,
+    .hiw-steps p .numbers {
+        font-size: 1.2rem;
+        line-height: 0;
+    }
+
+    .how-it-works {
+        margin-top: 50px;
+    }
+
+    section {
+        padding: 30px 0;
+    }
+
+    .city-row {
+        display: grid;
+        grid-template-columns: auto auto;
+        width: 100%;
+        gap: 50px;
+    }
+
+    .city img {
+        width: 350px;
+    }
+
+    .testimonials {
+        padding: 0 50px;
+    }
+
+    .testimonial-row {
+        display: grid;
+        grid-template-columns: repeat(3, 33%);
+        justify-content: center;
+        gap: 30px;
+    }
+
+    blockquote {
+        width: 100%;
+        font-size: 1.1rem;
+        line-height: 1.3;
+        position: relative;
+    }
+
+    .plans-container {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .plan-features li {
+        letter-spacing: 1px;
+    }
+
+    .plan {
+        width: 500px;
+    }
+
+    .contact-form {
+        padding: 0 20px;
+        width: 100%;
+        margin: 0 auto;
+        font-size: 1.1rem;
+        letter-spacing: 1px;
+        justify-self: center;
+        font-weight: 400;
+    }
+
+    .form-row {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #newsletter {
+        text-align: left;
+    }
+
+    input[type="email"],
+    input[type="text"],
+    select,
+    textarea {
+        width: 400px;
+        height: 40px;
+        font-size: 0.8rem;
+        border: 1px solid #555;
+    }
+
+    textarea {
+        height: 300px;
+    }
+
+    .form-row:nth-child(4) {
+        width: 400px;
+        flex-direction: row;
+        justify-self: flex-start;
+    }
+
+    .meals-showcase {
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+
+    .meals-showcase li {
+        width: 100%;
+    }
+
+    .meal-photo img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 390px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    section {
+        padding: 0;
+    }
+
+    .menu-btn {
+        display: block;
+        border: none;
+        background: none;
+        font-size: 2rem;
+        cursor: pointer;
+        color: white;
+    }
+
+    .logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 10vh;
+        left: 0;
+        width: 100%;
+        background: white;
+
+        flex-direction: column;
+        align-items: center;
+
+        gap: 20px;
+        padding: 20px 0;
+
+        display: none;
+        z-index: 1000;
+    }
+
+    .nav-links li a {
+        color: #555 !important;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        position: absolute;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 1.3rem;
+        line-height: 1.7;
+    }
+
+    .hero .btn:link,
+    .hero .btn:visited {
+        font-size: 1rem;
+        margin: 10px 0;
+    }
+
+    .about-us {
+        padding: 30px 10px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .about-us-items {
+        gap: 5px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .item {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .item ion-icon {
+        margin: 20px 0;
+    }
+
+    .item h2 {
+        font-size: 1.2rem;
+    }
+
+    .item p {
+        font-size: 1rem;
+        line-height: 1.3;
+        text-align: center;
+    }
+
+    .section-header p {
+        font-size: 1rem;
+    }
+
+    .section-header h1 {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+
+    .meals-showcase li {
+        width: 100%;
+    }
+
+    .meal-photo img {
+        width: 100%;
+        height: 150px;
+    }
+
+    .hiw-steps {
+        padding: 10px;
+    }
+
+    .hiw-steps p {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .hiw-steps .numbers {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 60px;
+        height: 60px;
+        border: 3px solid orange;
+        border-radius: 50%;
+        font-size: 1.5rem;
+        font-weight: 400;
+    }
+
+    .our-cities {
+        padding: 20px;
+    }
+
+    .city-row {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        gap: 50px;
+    }
+
+    .plan {
+        width: 300px;
+    }
+
+    .footer-main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .testimonials {
+        padding: 0 10px;
+        height: 120vh;
+        background-position: center center;
+    }
+
+    blockquote {
+        font-size: 0.9rem;
+        line-height: 1.3;
+    }
+
+    .testimonial-row {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .plan-box {
+        padding: 10px;
+    }
+
+    .plan-box h3 {
+        font-size: 1.1rem;
+    }
+
+    .plan-price span {
+        font-size: 2.3rem;
+        letter-spacing: 3px;
+    }
+
+    .plan-features {
+        padding: 10px;
+        font-size: 0.9rem;
+
+    }
+
+    .plan-features li {
+        letter-spacing: 0;
+    }
+
+    .sign-up-link a:link,
+    .sign-up-link a:visited {
+        padding: 10px 20px;
+        font-size: 1rem;
+    }
+
+    .download-links img {
+        width: 180px;
+        height: 100px;
+    }
+
+    .contact-form {
+        padding: 0 20px;
+        width: 100%;
+        font-size: 0.8rem;
+        letter-spacing: 0;
+        justify-self: center;
+        font-weight: 400;
+    }
+
+    .form-row {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    input[type="email"],
+    input[type="text"],
+    select,
+    textarea {
+        width: 300px;
+        height: 40px;
+        font-size: 0.7rem;
+        border: 1px solid #555;
+    }
+
+    .form-row:nth-child(4) {
+        width: 300px;
+        flex-direction: row;
+        justify-self: center;
+    }
+
+    textarea {
+        height: 100px;
+    }
+
+    footer {
+        padding: 20px 20px;
+    }
+
+    .footer-main {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-links,
+    .social {
+        padding: 0;
+    }
+
+    .footer-links li a,
+    .social li a {
+        font-size: 0.8rem;
+    }
+
+    .copyright {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    section {
+        padding: 0;
+    }
+
+    .menu-btn {
+        display: block;
+        border: none;
+        background: none;
+        font-size: 2rem;
+        cursor: pointer;
+        color: white;
+    }
+
+    .logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 10vh;
+        left: 0;
+        width: 100%;
+        background: white;
+
+        flex-direction: column;
+        align-items: center;
+
+        gap: 20px;
+        padding: 20px 0;
+
+        display: none;
+        z-index: 1000;
+    }
+
+    .nav-links li a {
+        color: #555 !important;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        position: absolute;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 1.3rem;
+        line-height: 1.7;
+    }
+
+    .hero .btn:link,
+    .hero .btn:visited {
+        font-size: 1rem;
+        margin: 10px 0;
+    }
+
+    .about-us {
+        padding: 30px 10px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .about-us-items {
+        gap: 5px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .item {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .item ion-icon {
+        margin: 20px 0;
+    }
+
+    .item h2 {
+        font-size: 1.2rem;
+    }
+
+    .item p {
+        font-size: 1rem;
+        line-height: 1.3;
+        text-align: center;
+    }
+
+    .section-header p {
+        font-size: 1rem;
+    }
+
+    .section-header h1 {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+
+    .meals-showcase li {
+        width: 100%;
+    }
+
+    .meal-photo img {
+        width: 100%;
+        height: 150px;
+    }
+
+    .hiw-steps {
+        padding: 10px;
+    }
+
+    .hiw-steps p {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .hiw-steps .numbers {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 60px;
+        height: 60px;
+        border: 3px solid orange;
+        border-radius: 50%;
+        font-size: 1.5rem;
+        font-weight: 400;
+    }
+
+    .our-cities {
+        padding: 20px;
+    }
+
+    .city-row {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        gap: 50px;
+    }
+
+    .plan {
+        width: 300px;
+    }
+
+    .footer-main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .testimonials {
+        padding: 0 10px;
+        height: 120vh;
+        background-position: center center;
+    }
+
+    blockquote {
+        font-size: 0.9rem;
+        line-height: 1.3;
+    }
+
+    .testimonial-row {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .plan-box {
+        padding: 10px;
+    }
+
+    .plan-box h3 {
+        font-size: 1.1rem;
+    }
+
+    .plan-price span {
+        font-size: 2.3rem;
+        letter-spacing: 3px;
+    }
+
+    .plan-features {
+        padding: 10px;
+        font-size: 0.9rem;
+
+    }
+
+    .plan-features li {
+        letter-spacing: 0;
+    }
+
+    .sign-up-link a:link,
+    .sign-up-link a:visited {
+        padding: 10px 20px;
+        font-size: 1rem;
+    }
+
+    .download-links img {
+        width: 180px;
+        height: 100px;
+    }
+
+    .contact-form {
+        padding: 0 20px;
+        width: 100%;
+        font-size: 0.8rem;
+        letter-spacing: 0;
+        justify-self: center;
+        font-weight: 400;
+    }
+
+    .form-row {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    input[type="email"],
+    input[type="text"],
+    select,
+    textarea {
+        width: 300px;
+        height: 40px;
+        font-size: 0.7rem;
+        border: 1px solid #555;
+    }
+
+    .form-row:nth-child(4) {
+        width: 300px;
+        flex-direction: row;
+        justify-self: center;
+    }
+
+    textarea {
+        height: 100px;
+    }
+
+    footer {
+        padding: 20px 20px;
+    }
+
+    .footer-main {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-links,
+    .social {
+        padding: 0;
+    }
+
+    .footer-links li a,
+    .social li a {
+        font-size: 0.8rem;
+    }
+
+    .copyright {
+        font-size: 0.8rem;
+    }
+}
